@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "TPS2113APWR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS2113APWR.pretty") (options "") (descr ""))
-)
