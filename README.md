@@ -1,4 +1,8 @@
 # BHI385 5V Breakout Board
+<p align="center">
+  <img src="images/pcb-3d-top.png" height="250">
+  <img src="images/pcb-3d-bottom.png" height="250">
+</p>
 
 ## Overview
 
@@ -26,5 +30,15 @@ Custom BHI385 smart sensor breakout board designed in KiCad for motion sensing, 
 |Operating voltage|1.8 V|
 |Design software|KiCad|
 
+## PCB Layout
 
+<p align="center">
+  <img src="images/pcb-layout.png" width="80%">
+</p>
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic.png" width="100%">
+</p>
 
